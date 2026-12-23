@@ -1,0 +1,14 @@
+{
+  "name": "摄像头录像控制台",
+  "short_name": "摄像头",
+  "description": "USB摄像头录像与人形/人脸识别",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111418",
+  "theme_color": "#111418",
+  "icons": [
+    { "src": "/static/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

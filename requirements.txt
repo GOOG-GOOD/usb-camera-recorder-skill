@@ -1,0 +1,4 @@
+opencv-python>=4.8
+numpy>=1.23
+PyQt5>=5.15
+flask>=2.2
